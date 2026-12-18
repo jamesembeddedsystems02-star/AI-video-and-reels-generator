@@ -24,7 +24,7 @@ import androidx.media3.effect.Presentation
 import androidx.media3.effect.RgbAdjustment
 import androidx.media3.effect.RgbFilter
 import androidx.media3.effect.SpeedChangeEffect
-import androidx.media3.effect.StaticOverlaySettings
+import androidx.media3.effect.OverlaySettings
 import androidx.media3.effect.TextOverlay
 import androidx.media3.effect.TextureOverlay
 import androidx.media3.transformer.Composition
@@ -256,7 +256,7 @@ object ReelBuilder {
         s.textBackground.argb?.let {
             span.setSpan(BackgroundColorSpan(it), 0, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
         }
-        val settings = StaticOverlaySettings.Builder()
+        val settings = OverlaySettings.Builder()
             .setBackgroundFrameAnchor(0f, s.textPosition.anchorY)
             .build()
         return TextOverlay.createStaticTextOverlay(span, settings)
