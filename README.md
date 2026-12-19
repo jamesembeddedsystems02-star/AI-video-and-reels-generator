@@ -1,6 +1,6 @@
-# AI Reels Studio
+# AI Reels Studio — Offline Android Reels and Shorts Video Editor
 
-An open-source, **fully offline** Android app that turns your photos, videos, text and music into Reels/Shorts in one tap. Pick a style, adjust the dropdowns, and press **Generate reel**. Nothing is uploaded; all rendering runs on the phone with Jetpack Media3 Transformer (hardware video encoding + OpenGL effects).
+An open-source, **fully offline** Android Reels and YouTube Shorts video editor that turns your photos, videos, text and music into Reels/Shorts in one tap. Pick a style, adjust the dropdowns, and press **Generate reel**. Nothing is uploaded; all rendering runs on the phone with Jetpack Media3 Transformer (hardware video encoding + OpenGL effects).
 
 ## Features (v0.1)
 
@@ -54,3 +54,7 @@ app/src/main/java/io/github/jamesgarapati/aireels/
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).
+
+## Related projects
+
+- [Knowledge Universe Offline Video Studio for Android](https://github.com/jamesembeddedsystems02-star/Video-generator-app)
